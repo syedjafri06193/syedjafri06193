@@ -1,6 +1,6 @@
 # Hi, I'm Syed Jafri
 
-🌐 **Websites:** [syedjafri.tech](https://syedjafri.tech) · [syedjafri.xyz](https://syedjafri.xyz)<br>
+🌐 **Websites:** [syedjafri.tech](https://syedjafri.tech) · <br>
 📅 **Schedule a Call:** [Meeting](https://calendly.com/syedjafri06193/15min)
 
 ---
